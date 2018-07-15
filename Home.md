@@ -5,4 +5,4 @@ The homebrew app store is an SDL2 graphical package manager for the Nintendo Swi
 
 The purpose of this wiki is to document some compatibility issues with some of the more popular common repos. The goal being to create the best experience for the users and to provide documentation to repo maintainers about the status of their packages.
 
-- [Switchbru Compatibility Wiki](vgmoose/appstorenx/wiki/Switchbru-Repo)
+- [Switchbru Compatibility Wiki](Switchbru-Repo)
