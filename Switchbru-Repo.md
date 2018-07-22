@@ -28,7 +28,8 @@ pixel painter | works | 1.5.0 |
 remsinsce | works | 1 | 
 sdl pong | works | 0.2 | 
 ~~snake~~ | quits gracefully | 4 | error caught by love potion
-~~spacenx~~ | hangs (can hit home) |  | works only on 3.x
+spacenx | works | 1.1 | 
+sdl-hello | works | 1.1 |
 svitch | works | 1.0.0 | 
 switch ident console | works | 0.1.0 | 
 tetri switch | works | 1.1.0 | 
