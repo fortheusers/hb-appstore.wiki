@@ -6,15 +6,16 @@ The status column should refer to the latest reasonable firmware, in this case 5
 Name | Status | Version | Notes
 -----|-|-|----
 ~~rawgl~~ | Crashes | 1.0 | 2168-001 after running
+appstorenx | works | 1.0 | 😛 
 botw save editor | works | 0.1 | Package contains two nro's, generating a folder in hbmenu
 ~~Brew.js~~ | Hangs then crashes | 1 | 2168-002 when pushing a while loading
 sword and fairy | works | 0.0.1 | crashes when hitting +
 Chip8 | Works | 0.3 | Some roms work, MERLIN crashes
-~~desmume-nx~~ | Needs update | 0.0.1 | 
+desmume-nx | Works | 0.0.3 | menu and options are WIP, but plays roms
 fireplace-nx | Works | 0.1 | 
 Flavortown | Works | 1.0.0 |
-ftpd | Works |  | doesn't show IP
-FUck you | Works | 1.5 | 
+ftpd | Works |  | 
+Fuck you | Works | 1.5 | very rude app
 gag-order | Works(?) | 1.0.0 | runs on 5.x, don't know if patches supernag yet
 ~~gambette~~ | quits | 1.0.0 | returns to hbmenu
 laines | works | 1.1 | 
@@ -25,6 +26,7 @@ nx-shell | works | 1.0.3 |
 open tyrian | works | 1 | 
 openliero | works | 1.0.0 | 
 pixel painter | works | 1.5.0 | 
+pusha | works | 1.0.1
 remsinsce | works | 1 | 
 sdl pong | works | 0.2 | 
 ~~snake~~ | quits gracefully | 4 | error caught by love potion
