@@ -6,7 +6,6 @@ The status column should refer to the latest reasonable firmware, in this case 5
 Name | Status | Version | Notes
 -----|-|-|----
 ~~rawgl~~ | Crashes | 1.0 | 2168-001 after running
-appstorenx | works | 1.0 | 😛 
 botw save editor | works | 0.1 | Package contains two nro's, generating a folder in hbmenu
 ~~Brew.js~~ | Hangs then crashes | 1 | 2168-002 when pushing a while loading
 sword and fairy | works | 0.0.1 | crashes when hitting +
@@ -39,3 +38,4 @@ useless homebrew | works | 1 |
 vba next | works | 0.6 | 
 wae | works | 1.0.0 | 
 khedgb | works |  | needs special rom directory, crashes when exiting
+appstorenx | works | 1.0 | 😛 
