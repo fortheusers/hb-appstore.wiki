@@ -7,9 +7,10 @@ Name | Status | Version | Notes
 -----|-|-|----
 ~~rawgl~~ | Crashes | 1.0 | 2168-001 after running
 botw save editor | works | 0.1 | Package contains two nro's, generating a folder in hbmenu
-~~Brew.js~~ | Hangs then crashes | 1 | 2168-002 when pushing a while loading
+~~Brew.js~~ | Hangs then crashes | 1 | 2168-002 when pushing a while loading, needs Brewjs examples
 sword and fairy | works | 0.0.1 | crashes when hitting +
 Chip8 | Works | 0.3 | Some roms work, MERLIN crashes
+CustomUI | Works | 0.1 |
 desmume-nx | Works | 0.0.3 | menu and options are WIP, but plays roms
 fireplace-nx | Works | 0.1 | 
 Flavortown | Works | 1.0.0 |
@@ -19,7 +20,7 @@ gag-order | Works(?) | 1.0.0 | runs on 5.x, don't know if patches supernag yet
 ~~gambette~~ | quits | 1.0.0 | returns to hbmenu
 laines | works | 1.1 | 
 love story demo | works | 1 | 
-Minesweeper | Works | 1.1.0 | touch only, can flag mines with skulls, touch game over to restart, can die on first move
+Minesweeper | Works | 2.0| touch only, can flag mines with skulls, touch game over to restart
 mystery of solarus | Works | 1.11.0 | 
 nx-shell | works | 1.0.3 | 
 open tyrian | works | 1 | 
