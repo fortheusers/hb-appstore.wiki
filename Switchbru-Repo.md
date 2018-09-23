@@ -1,6 +1,6 @@
 The Switchbru repo is located at [switchbru.com/appstore](https://switchbru.com/appstore) and hosts homebrew for the Nintendo Switch.
 
-The status column should refer to the latest reasonable firmware, in this case 5.1.0. Additional notes may contain other information.
+The status column should refer to the latest reasonable firmware, in this case 6.0. Additional notes may contain other information.
 
 ## Compatibility list
 Name | Status | Version | Notes
